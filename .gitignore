@@ -8,3 +8,6 @@ output/
 users_db.json
 test_*.py
 test_simple.docx
+.opencode-context*.json
+stdout.log
+stderr.log

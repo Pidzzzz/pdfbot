@@ -106,6 +106,40 @@ docker build -t pdfbot .
 docker run -d --name pdfbot --env-file .env pdfbot
 ```
 
+## Auto-Start on Windows
+
+Bot akan jalan otomatis tiap kali Windows restart:
+
+```powershell
+# Install startup shortcut (cukup sekali)
+.\start-pdfbot.ps1 -Install
+
+# Manual start/restart
+.\start-pdfbot.ps1
+
+# Remove from startup
+.\start-pdfbot.ps1 -Remove
+```
+
+Script ini otomatis `git pull` sebelum menjalankan bot, jadi update terbaru langsung kebawa.
+
+## OpenCode Context
+
+Simpan dan restore konteks pengerjaan biar bisa lanjut setelah restart PC:
+
+```powershell
+# Simpan context (branch, uncommitted files, status bot)
+.\opencode-context.ps1 save
+
+# Lihat context terakhir
+.\opencode-context.ps1 restore
+
+# Cek status singkat
+.\opencode-context.ps1 status
+```
+
+Data tersimpan di `.opencode-context.json` (tidak di-track git).
+
 ## Tech Stack
 - **Python** 3.14
 - **python-telegram-bot** 22.8
