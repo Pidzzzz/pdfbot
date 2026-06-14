@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+APIBOT.txt
+*.log
+downloads/
+output/
+users_db.json
+test_*.py
+test_simple.docx
