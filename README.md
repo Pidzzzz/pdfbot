@@ -1,5 +1,9 @@
 # PDF Bot — Telegram Bot for PDF Operations
 
+<p align="center">
+  <img src="logo.jpg" alt="PDF Bot Logo" width="200" />
+</p>
+
 A feature-rich Telegram bot that can convert, edit, and manipulate PDF files with ease.
 
 ## Features
